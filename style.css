@@ -1,0 +1,26 @@
+ /* Centrer tous les textes de la page */
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      line-height: 1.6;
+    }
+
+    /* Style pour les titres (h1, h2, etc.) */
+    h1, h2 {
+      border: 3px dashed #333;   /* bordure autour des titres */
+      padding: 10px;
+      display: inline-block;     /* pour que la bordure épouse la largeur du texte */
+      margin-bottom: 20px;
+    }
+
+
+
+    /* Facultatif : un lien orné pour démontrer l’attribut title */
+    a {
+      color: #6a006a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;}

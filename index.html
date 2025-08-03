@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Page d'exercice – Styles & attribut title</title>
+  <link rel = "stylesheet" href="style.css">
+  <style>
+    /* Couleurs différentes pour chaque paragraphe */
+    p:nth-of-type(1) { color: #e60000; } /* rouge */
+    p:nth-of-type(2) { color: #005ce6; } /* bleu */
+    p:nth-of-type(3) { color: #00802b; } /* vert */
+    p:nth-of-type(4) { color: #e65c00; } /* orange */
+  </style>
+</head>
+<body>
+
+  <h1 title="Titre principal de la page">Bienvenue sur ma page !</h1>
+
+  <p title="Premier paragraphe de couleur rouge">
+    Ceci est le **premier paragraphe**. Il est rouge pour être distingué du reste.
+  </p>
+
+  <p title="Deuxième paragraphe, bleu">
+    Voilà le **deuxième paragraphe**, coloré en bleu. Le texte est aligné au centre.
+  </p>
+
+  <p title="Troisième paragraphe, vert">
+    Voici le **troisième paragraphe**, en vert cette fois-ci. L’attribut <code>title</code> s’affichera au survol.
+  </p>
+
+  <p title="Quatrième paragraphe, orange">
+    Et finalement le **quatrième paragraphe**, orange pour varier les plaisirs.
+  </p>
+
+  <h2 title="Sous-titre h2 avec bordure">Un petit sous-titre pour tester h2</h2>
+
+  <p>
+    Un autre paragraphe sans couleur particulière mais avec un <a href="#"
+    title="Lien vers rien : #">lien démonstratif</a> qui utilise aussi l’attribut <code>title</code>.
+  </p>
+
+</body>
+</html>
